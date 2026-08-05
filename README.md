@@ -1,4 +1,4 @@
-## Hey! I’m Mirko, exploring NLP and AI 👋
+## Hey! I’m Mirko, exploring NLP, with a focus on interpretability, Responsible AI, and AI safety. 👋
 Learn more about me, my publications, and projects on my website, CV, and socials:
 
 [![Website](https://img.shields.io/badge/Website-yellow?style=for-the-badge&logoColor=white)](https://sommer.pub/)
